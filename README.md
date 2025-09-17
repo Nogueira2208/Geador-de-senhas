@@ -1,1 +1,1 @@
-# Geador-de-senhas
+# senhas
